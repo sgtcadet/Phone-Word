@@ -1,0 +1,149 @@
+Microsoft Windows Recall: Features, Benefits, Security and Privacy Concerns
+
+Howard Grant
+[TODO: Add Institution]
+MS I – Microsoft Windows
+Instructor: [TODO: Add Name -Howard]
+December 17, 2026
+
+Introduction
+
+Microsoft Windows Recall is an artificial intelligence (AI) feature introduced for Windows 11 Copilot+ PCs. It is designed to help users find information about activities they previously performed on their computers. Instead of manually searching through files, browser history, or applications, users can describe something they remember seeing, and Recall helps them locate it.
+
+Recall works like a photographic memory for a computer. It periodically captures snapshots of the user's screen and uses artificial intelligence to analyze and organize the information so it can be searched later. Although this feature can improve productivity, it has also raised concerns about privacy and cybersecurity because it collects and stores information about a user's computer activity (Microsoft, n.d.-a).
+
+How Does Windows Recall Work?
+
+Recall periodically captures snapshots of the computer screen when the displayed content changes. These snapshots are stored locally on the computer and analyzed using artificial intelligence.
+
+Users can search for previously viewed information using natural language. For example, a user could search for "the website where I saw a blue laptop" or "the document I was working on yesterday." Recall then searches its stored information and displays relevant snapshots that may help the user find what they are looking for.
+
+The feature also includes a timeline that allows users to browse their previous computer activities. It is important to understand that Recall captures screenshots rather than continuously recording video or audio. Users must first choose to enable snapshot saving before this information is collected (Microsoft, n.d.-a).
+
+System Requirements for Windows Recall
+
+Recall is designed for compatible Windows 11 Copilot+ PCs. According to Microsoft (n.d.-b), the minimum system requirements include:
+
+A compatible Copilot+ PC that meets the Secured-core standard.
+
+A Neural Processing Unit (NPU) capable of at least 40 TOPS.
+
+At least 16 GB of RAM.
+
+At least 8 logical processors.
+
+At least 256 GB of storage capacity.
+
+At least 50 GB of available storage space to enable Recall.
+
+Device Encryption or BitLocker enabled.
+
+Windows Hello Enhanced Sign-in Security configured with at least one biometric sign-in option.
+
+These requirements allow Recall to perform its AI-related processing locally on the computer rather than relying on cloud processing.
+
+Benefits of Windows Recall
+
+There are several advantages to using Windows Recall.
+
+Improved productivity: Users can quickly find information they previously viewed without manually searching through different applications.
+
+Time saving: Instead of remembering file names, website addresses, or where information was located, users can describe what they remember.
+
+Easy information retrieval: The natural-language search feature makes it easier to locate previously viewed content.
+
+Local processing: Recall processes and stores its snapshots locally on the computer. This reduces the need to send personal screen information to cloud services.
+
+Convenience: The timeline allows users to revisit previous activities and continue working from where they left off (Microsoft, n.d.-a).
+
+Security and Privacy Concerns
+
+One of the biggest concerns surrounding Windows Recall is the amount of personal information it can collect. Since Recall captures screenshots of computer activity, its snapshots could contain sensitive information such as emails, financial details, personal documents, and other confidential information.
+
+If an attacker gains unauthorized access to this information, it could potentially expose a large amount of a user's personal data.
+
+When Recall was initially announced in 2024, security researchers raised concerns about how captured information would be stored and protected. Microsoft subsequently delayed its wider release and redesigned its security architecture to address these concerns (Microsoft, 2024).
+
+Microsoft introduced several security improvements:
+
+Encryption: Snapshots and associated information are encrypted to help prevent unauthorized access.
+
+Windows Hello: Users must authenticate before accessing Recall and their saved snapshots.
+
+Local storage: Snapshots are stored on the device rather than being uploaded to Microsoft's servers.
+
+Virtualization-Based Security (VBS): A protected environment called a VBS Enclave is used to isolate sensitive Recall operations.
+
+Sensitive information filtering: Recall includes a feature that helps prevent potentially sensitive information, such as passwords and credit card numbers, from being saved in snapshots.
+
+User control: Users can pause snapshot collection, delete saved information, filter applications and websites, or disable Recall (Microsoft, 2024; Microsoft, n.d.-b).
+
+Although these improvements provide additional protection, they do not eliminate every possible security risk. For example, malware or unauthorized software operating within a compromised user session may still present a threat to information that becomes accessible during an authorized Recall session. This demonstrates that encryption alone cannot protect information from every type of attack.
+
+How Can Users Protect Their Information?
+
+Users should take several precautions when using Windows Recall:
+
+Only enable Recall if they understand how it works and are comfortable with the information it collects.
+
+Use Windows Hello to protect access to their computer and Recall.
+
+Enable BitLocker or Windows Device Encryption.
+
+Configure Recall to exclude sensitive applications and websites.
+
+Regularly review and delete snapshots that are no longer needed.
+
+Pause or disable Recall when it is not required.
+
+Keep Windows and security software updated.
+
+Avoid leaving an authenticated computer unattended.
+
+Organizations should also consider whether Recall is appropriate for their environment, especially where employees handle confidential business information, financial records, or personal information. Microsoft provides management policies that allow IT administrators to control the availability of Recall in managed Windows environments (Microsoft, n.d.-b).
+
+How to Manage or Disable Recall
+
+Users can manage Recall through Windows Settings.
+
+To manage its settings:
+
+Open Settings.
+
+Select Privacy & security.
+
+Select Recall & snapshots.
+
+From there, users can control snapshot saving, filter applications and websites, manage storage, and delete snapshots.
+
+To remove Recall completely:
+
+Search for Turn Windows features on or off.
+
+Open the Windows Features dialog.
+
+Locate and uncheck Recall.
+
+Restart the computer when prompted.
+
+Microsoft explains that Recall is an optional Windows feature and that previously saved snapshots are deleted when the feature is removed (Microsoft, n.d.-a).
+
+Conclusion
+
+Microsoft Windows Recall is an interesting AI feature that can make everyday computer use more convenient by allowing users to search and retrieve information from their previous activities. It can save time, improve productivity, and make information easier to locate.
+
+However, the feature also introduces important privacy and cybersecurity concerns because it collects information about what users view on their screens. Although Microsoft has introduced encryption, Windows Hello authentication, and other security protections, no security system is completely risk-free.
+
+In my opinion, Recall can be useful, but users should understand the privacy implications before enabling it. From an IT security perspective, convenience should never come at the expense of protecting sensitive information. Users and organizations should carefully evaluate the risks and apply appropriate security controls.
+
+References
+
+Microsoft. (2024, September 27). Update on Recall security and privacy architecture. Windows Experience Blog. https://blogs.windows.com/windowsexperience/2024/09/27/update-on-recall-security-and-privacy-architecture/
+
+Microsoft. (n.d.-a). Retrace your steps with Recall. Microsoft Support. https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall
+
+Microsoft. (n.d.-b). Manage Recall for Windows clients. Microsoft Learn. https://learn.microsoft.com/en-us/windows/client-management/manage-recall
+
+Microsoft. (n.d.-c). Privacy and control over your Recall experience. Microsoft Support. https://support.microsoft.com/en-us/windows/privacy/privacy-and-control-over-your-recall-experience
+
+Microsoft. (n.d.-d). Manage your Recall snapshots and disk space. Microsoft Support. https://support.microsoft.com/en-us/windows/ai/ai-features/manage-your-recall-snapshots-and-disk-space
